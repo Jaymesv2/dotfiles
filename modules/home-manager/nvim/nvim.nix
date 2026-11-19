@@ -26,8 +26,8 @@ in {
   home.packages = (with pkgs; [
     codex
     # codex-acp
-    mcphub
-    mcp-proxy
+    # mcphub
+    # mcp-proxy
     openssl
     neovide
     clang-tools
@@ -42,7 +42,7 @@ in {
     uv
   ]) ++ (with pkgs-unstable; [
     tinymist
-    mcp-nixos
+    # mcp-nixos
     websocat
   ]);
 
@@ -141,11 +141,10 @@ in {
       # AI?? REALLY?? I LOVE AI!!!! SO GOOOOOOD
       pkgs.vimPlugins.avante-nvim
     ] ++ /*builtins.map makeOptional*/ (with pkgs-unstable.vimPlugins; [
-        mcphub-nvim
+        #mcphub-nvim
 
       render-markdown-nvim # avante dep
 
-      avante-nvim
 
       bufresize-nvim
       # hbac-nvim

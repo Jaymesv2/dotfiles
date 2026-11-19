@@ -220,6 +220,7 @@
 
   programs.nix-ld.enable = true;
   environment.variables = {
+    LD_PRELOAD="/run/current-system/sw/lib/libSDL3.so";
     #NIX_LD = lib.fileContents "${pkgs.stdenv.cc}/nix-support/dynamic-linker";
   };
 

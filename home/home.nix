@@ -131,7 +131,7 @@
         element-desktop
 
         # productivity
-        # logseq
+        logseq
         obsidian
         libreoffice
         todoist-electron
@@ -204,7 +204,11 @@
 	    # nix-gaming.packages.x86_64-linux.osu-stable
 	    # nix-gaming.packages.x86_64-linux.osu-lazer-bin
   ];
-
+  programs.vscodium = {
+    enable = true;
+    #package = pkgs.vscodium;
+    mutableExtensionsDir = true;
+  };
 
   services.protonmail-bridge.enable = true;
 

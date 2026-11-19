@@ -10,7 +10,9 @@
     systemd.network.wait-online.enable = false;
     boot.loader.timeout = 1;
     services.ratbagd.enable = true;
+
     environment.systemPackages = with pkgs; [
+      sdl3.lib
       piper
       libratbag
       linux-firmware 
