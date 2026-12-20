@@ -183,7 +183,7 @@
 
         sops
 
-        zotero
+        #zotero
         ymuse
         alsa-utils
         bitwarden-desktop
