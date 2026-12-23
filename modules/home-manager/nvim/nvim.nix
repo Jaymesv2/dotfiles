@@ -4,7 +4,8 @@ in {
   workingFiles.enable = true;
   workingFiles.file.neovimConfig.linkSource = ".config/nix/modules/home-manager/nvim";
   # 
-  programs.neovim.package = pkgs-unstable.neovim-unwrapped; 
+  # programs.neovim.package = pkgs-unstable.neovim-unwrapped; 
+  programs.neovim.package = pkgs.neovim-unwrapped; 
 
   home.file.neovimConfig = {
       enable = true;

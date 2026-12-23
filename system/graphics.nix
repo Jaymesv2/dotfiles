@@ -49,7 +49,7 @@
       exit 0
     '';
 in{
-  imports = [ ./cwc.nix ];
+  #imports = [ ./cwc.nix ];
 
 
 

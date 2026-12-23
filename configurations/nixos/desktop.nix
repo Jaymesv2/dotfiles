@@ -169,7 +169,8 @@
     zsh
     wireguard-tools
 
-    greetd.gtkgreet
+    #greetd.gtkgreet
+
     cage
     dig
     kopia
@@ -220,7 +221,9 @@
 
   programs.nix-ld.enable = true;
   environment.variables = {
-    LD_PRELOAD="/run/current-system/sw/lib/libSDL3.so";
+    # Global SDL3 preload breaks Steam (steamui.so needs a newer SDL3 than nixpkgs ships).
+    # If some program needs this, set it only on that program's wrapper.
+    #LD_PRELOAD="/run/current-system/sw/lib/libSDL3.so";
     #NIX_LD = lib.fileContents "${pkgs.stdenv.cc}/nix-support/dynamic-linker";
   };
 

@@ -1,7 +1,7 @@
 { pkgs, config, ...}: {
     services.avahi = {
         enable = true;
-        nssmdns = true;  # Allows .local name resolution
+        nssmdns4 = true;  # Allows .local name resolution
         openFirewall = true;
     };
 

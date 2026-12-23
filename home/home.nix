@@ -23,6 +23,7 @@
   nixpkgs.config.allowUnfreePredicate = pkg: 
     builtins.elem (lib.getName pkg) [
       "discord"
+      "discord-unwrapped"
       "obsidian"
       "todoist-electron"
       # "vscode"
@@ -98,7 +99,7 @@
       intiface-central
 
       wireshark
-      hexchat
+      #hexchat
 
       ripgrep
       fd
@@ -168,7 +169,7 @@
         # drive recovery
         diskscan
         parted
-        gnomecast
+        # gnomecast
         gnome-disk-utility
         gparted
 
@@ -241,6 +242,17 @@
     };
     Install.WantedBy = [ "graphical-session.target" ];
   };
+
+
+  programs.nh = {
+    enable = true;
+    clean = {
+      enable = true;
+      dates = "daily";
+      extraArgs = "--keep 5 --keep-since 3d";
+    };
+  };
+
 
   # 'programs.vicinae'.
   # setup home manager `backupCommand`

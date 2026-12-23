@@ -90,7 +90,8 @@
       target = ".config/awesome";
   };
 
-  home.packages = with pkgs; [ xsecurelock nitrogen xscreensaver xidlehook brightnessctl playerctl 
+  #home.packages = with pkgs; [ xsecurelock nitrogen xscreensaver xidlehook brightnessctl playerctl 
+  home.packages = with pkgs; [ xsecurelock xscreensaver xidlehook brightnessctl playerctl 
     # picom
   ];
 
